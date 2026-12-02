@@ -17,7 +17,6 @@ export const summary = {
   headline: "Shop floor to software.",
   intro: [
     "I'm Aebbie Rontos, a senior software engineer building end-to-end manufacturing systems: real-time dashboards, production and quality systems, ERP integrations, and paperless digital workflows.",
-    "12 years in manufacturing, from the plant floor to senior engineering. Now I'm bringing AI into plant operations.",
   ],
 };
 
