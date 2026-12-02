@@ -155,10 +155,10 @@ export const experience: {
 ];
 
 export const stack: { group: string; items: string[] }[] = [
-  { group: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "Redux", "Tailwind CSS", "SAPUI5 / Fiori"] },
-  { group: "Backend", items: ["C#", ".NET Core", "ASP.NET MVC", "GraphQL / Apollo", "Node.js", "REST APIs", "System Architecture"] },
+  { group: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "SAPUI5 / Fiori"] },
+  { group: "Backend", items: ["C#","python", ".NET, "GraphQL / Apollo", "Node.js", "REST", "RabbitMq", "System Architecture"] },
   { group: "Data", items: ["SQL Server", "PostgreSQL", "T-SQL", "Database Design"] },
   { group: "Industrial", items: ["PLC", "OPC UA", "Epicor ERP", "SAP", "Tulip"] },
   { group: "AI", items: ["Claude Code", "Codex", "GitHub Copilot", "Azure AI Foundry", "OpenAI API", "AI SDK", "LangChain", "MCP", "Ollama"] },
-  { group: "Cloud & DevOps", items: ["Azure", "Azure Functions", "Azure DevOps", "Docker", "Git", "Linux"] },
+  { group: "Cloud & DevOps", items: ["Azure","Vercel", "Google Cloud", "Azure Functions", "Azure DevOps", "Docker", "Git", "Linux"] },
 ];
