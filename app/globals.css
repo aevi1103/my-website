@@ -90,8 +90,8 @@
   --card-foreground: oklch(0.985 0.001 106.423);
   --popover: oklch(0.216 0.006 56.043);
   --popover-foreground: oklch(0.985 0.001 106.423);
-  --primary: oklch(0.795 0.184 86.047);
-  --primary-foreground: oklch(0.421 0.095 57.708);
+  --primary: oklch(0.7 0.19 38);
+  --primary-foreground: oklch(0.16 0.02 40);
   --secondary: oklch(0.274 0.006 286.033);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.268 0.007 34.298);
@@ -101,7 +101,7 @@
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.553 0.013 58.071);
+  --ring: oklch(0.7 0.19 38);
   --chart-1: oklch(0.869 0.005 56.366);
   --chart-2: oklch(0.553 0.013 58.071);
   --chart-3: oklch(0.444 0.011 73.639);
@@ -127,4 +127,71 @@
   html {
     @apply font-sans;
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------- "What I build" card animations ---------- */
+@keyframes ring-fill {
+  from { stroke-dashoffset: var(--ring-from); }
+  to { stroke-dashoffset: var(--ring-to); }
+}
+@keyframes grow-x {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes signal-scroll {
+  to { transform: translateX(-50%); }
+}
+@keyframes live-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(52 211 153 / 0.7); }
+  70% { box-shadow: 0 0 0 6px rgb(52 211 153 / 0); }
+}
+@keyframes flow {
+  0% { left: 0; opacity: 0; }
+  15%, 85% { opacity: 1; }
+  100% { left: calc(100% - 5px); opacity: 0; }
+}
+@keyframes typing {
+  0% { max-width: 0; }
+  35%, 90% { max-width: 32ch; }
+  100% { max-width: 0; }
+}
+@keyframes answer {
+  0%, 40% { opacity: 0; transform: translateY(4px); }
+  48%, 88% { opacity: 1; transform: none; }
+  96%, 100% { opacity: 0; }
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.typing {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.caret {
+  height: 1.1em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ring-fill { stroke-dashoffset: var(--ring-from); }
+  [data-inview] .ring-fill { animation: ring-fill 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s forwards; }
+
+  .grow-x { transform: scaleX(0); transform-origin: left; }
+  [data-inview] .grow-x { animation: grow-x 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0s) forwards; }
+
+  .signal-scroll { animation: signal-scroll 8s linear infinite; }
+  .live-dot { animation: live-pulse 1.8s ease-out infinite; }
+  .flow-dot { animation: flow 1.8s linear var(--d, 0s) infinite; opacity: 0; }
+
+  .typing { max-width: 0; }
+  .answer { opacity: 0; }
+  [data-inview] .typing { animation: typing 9s steps(32, end) infinite; }
+  [data-inview] .answer { animation: answer 9s ease-out infinite; }
+  .caret { animation: blink 1s step-end infinite; }
 }

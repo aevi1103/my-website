@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# my-website
 
-## Getting Started
+A personal website built with [Next.js 16](https://nextjs.org) (App Router), React 19, Tailwind CSS v4, and [shadcn/ui](https://ui.shadcn.com). Animations use [GSAP](https://gsap.com).
 
-First, run the development server:
+> **Note:** This uses Next.js 16, which differs from older Next.js versions in APIs and conventions. The docs for the installed version are in `node_modules/next/dist/docs/`. Check them before relying on older tutorials.
+
+## Requirements
+
+- Node.js **20.9 or later**
+- npm (the repo includes `package-lock.json`)
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000). The page reloads as you edit files.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command         | What it does                         |
+| --------------- | ------------------------------------ |
+| `npm run dev`   | Start the dev server                 |
+| `npm run build` | Build for production                 |
+| `npm run start` | Serve the production build           |
+| `npm run lint`  | Run ESLint                           |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+  layout.tsx        Root layout: fonts (Outfit, Oxanium, Geist), global CSS, metadata
+  page.tsx          Home page (/)
+  globals.css       Tailwind v4 setup and theme tokens (CSS variables)
+components/
+  ui/               shadcn/ui components (e.g. button.tsx)
+  SplitText.jsx     GSAP text-reveal animation component (from React Bits)
+lib/
+  utils.ts          `cn()` helper for merging class names
+public/             Static files, served from /
+next.config.ts      Next.js config
+components.json     shadcn/ui config
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The `@/` import alias points to the project root, for example `@/components/ui/button`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Styling
 
-## Deploy on Vercel
+- **Tailwind CSS v4** is configured in CSS, not in a `tailwind.config` file. Theme tokens (colors, radii, fonts) are CSS variables in [app/globals.css](app/globals.css).
+- **Fonts** are loaded with `next/font/google` in [app/layout.tsx](app/layout.tsx):
+  - `font-sans` is Outfit (body text)
+  - `font-heading` is Oxanium (headings)
+  - `font-mono` is Geist Mono
+- **Dark mode** applies when a parent element has the `dark` class.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Adding components
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+shadcn/ui components go in `components/ui/`:
+
+```bash
+npx shadcn@latest add card
+```
+
+The [React Bits](https://reactbits.dev) registry is also configured, so you can add its animated components the same way:
+
+```bash
+npx shadcn@latest add @react-bits/<component-name>
+```
+
+## Next.js configuration
+
+[next.config.ts](next.config.ts) turns on these options:
+
+- `cacheComponents`: Cache Components (the newer caching and partial prerendering model)
+- `partialPrefetching`
+- `experimental.agentFeedback`
+- A Turbopack rule that runs CSS through `@tailwindcss/turbopack`
+
+## Deployment
+
+Any host that runs Next.js will work. [Vercel](https://vercel.com/new) is the simplest: import the repository and it detects Next.js automatically. To host it yourself:
+
+```bash
+npm run build
+npm run start
+```
