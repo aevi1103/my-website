@@ -8,8 +8,7 @@ export const profile = {
   links: {
     linkedin: "https://www.linkedin.com/in/aebbie-rontos-9a656972/",
     github: "https://github.com/aevi1103",
-    // TODO: replace with your real email
-    email: "you@example.com",
+    email: "aevirontos@gmail.com",
   },
 };
 
