@@ -156,7 +156,7 @@ export const experience: {
 
 export const stack: { group: string; items: string[] }[] = [
   { group: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "SAPUI5 / Fiori"] },
-  { group: "Backend", items: ["C#", "python", ".NET, "GraphQL", "Node", "REST", "RabbitMQ", "System Architecture"] },
+  { group: "Backend", items: ["C#", "python", ".NET", "GraphQL", "Node", "REST", "RabbitMQ", "System Architecture"] },
   { group: "Data", items: ["SQL Server", "PostgreSQL", "T-SQL", "Database Design"] },
   { group: "Industrial", items: ["PLC", "OPC UA", "Epicor ERP", "SAP", "Tulip"] },
   { group: "AI", items: ["Claude Code", "Codex", "GitHub Copilot", "Azure AI Foundry", "OpenAI API", "AI SDK", "LangChain", "MCP", "Ollama"] },
