@@ -1,0 +1,1571 @@
+[
+	{
+		"id": "ACoAAA9jhE4BHNeJl4Fktq5EEfpRL3CS1NJ75Jc",
+		"publicIdentifier": "aebbie-rontos-9a656972",
+		"linkedinUrl": "https://www.linkedin.com/in/aebbie-rontos-9a656972",
+		"firstName": "Aebbie",
+		"lastName": "Rontos",
+		"pronoun": null,
+		"emails": [],
+		"headline": "Sr. Software Engineer @ P.J. Wallbank Springs, Inc.",
+		"openToWork": false,
+		"hiring": false,
+		"premium": false,
+		"influencer": false,
+		"memorialized": false,
+		"creator": true,
+		"location": {
+			"linkedinText": "South Bend, Indiana, United States",
+			"countryCode": "US",
+			"parsed": {
+				"text": "South Bend, IN, United States",
+				"countryCode": "US",
+				"regionCode": null,
+				"country": "United States",
+				"countryFull": "United States of America",
+				"state": "Indiana",
+				"city": "South Bend"
+			}
+		},
+		"objectUrn": "258180174",
+		"registeredAt": "2013-05-27T01:55:03.000Z",
+		"topSkills": [".NET Core", "Azure", "React.js", "C#", "GraphQL"],
+		"connectionsCount": 277,
+		"followerCount": 298,
+		"verified": true,
+		"about": "Software Engineer specializing in custom Manufacturing Execution Systems (MES) and industrial web applications. I build full-stack solutions that bridge shop floor operations and modern software, real-time machine monitoring, OEE dashboards, production scheduling, and traceability systems.\n\nI also integrate AI into internal tooling using Azure AI Foundry, OpenAI, and the AI SDK and building agents, MCP servers, and intelligent assistants that surface actionable insights from manufacturing data.\n\nStack: React, Next.js, C# / .NET, SQL Server, GraphQL, and Azure.",
+		"industry": {
+			"id": 96,
+			"name": "IT Services and IT Consulting"
+		},
+		"currentPosition": [
+			{
+				"position": "Sr. Software Engineer",
+				"location": null,
+				"employmentType": "Full-time",
+				"workplaceType": "Remote",
+				"companyName": "PJ Wallbank Springs, Inc.",
+				"companyUniversalName": "p-j-wallbank-springs-inc-",
+				"companyLinkedinUrl": "https://www.linkedin.com/company/p-j-wallbank-springs-inc-/",
+				"companyId": "3263265",
+				"duration": "1 yr 11 mos",
+				"description": null,
+				"skills": null,
+				"experienceGroupId": "b985a84ff9ca6b0b7b699da2a0fc240a78bc62c3",
+				"startDate": {
+					"month": "Feb",
+					"year": 2025,
+					"text": "Feb 2025"
+				},
+				"endDate": {
+					"text": "Present"
+				},
+				"companyLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_400_400/company-logo_400_400/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=X8VP2jA29dGO_JVVLwTuYAldxDPWO4JOfaNzAAbwgFg",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_400_400/company-logo_400_400/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=X8VP2jA29dGO_JVVLwTuYAldxDPWO4JOfaNzAAbwgFg",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_200_200/company-logo_200_200/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=XkUZPgwrvfehh2o6N5SMj4-qVc_nKQW9p4ToejQJqLw",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_100_100/company-logo_100_100/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=j-IWamimtEHBfY_tKNRsvpVr8FeMVmK25vr9bZ3fyvo",
+							"width": 100,
+							"height": 100
+						}
+					]
+				},
+				"geoId": null
+			}
+		],
+		"profileTopEducation": [
+			{
+				"schoolName": "Indiana University South Bend",
+				"description": null,
+				"insights": null,
+				"grade": null,
+				"skills": null,
+				"schoolLinkedinUrl": "https://www.linkedin.com/company/29519/",
+				"schoolId": "29519",
+				"degree": "Bachelor’s Degree",
+				"fieldOfStudy": "Management Information Systems, General",
+				"period": "2015 - 2017",
+				"startDate": {
+					"year": 2015,
+					"text": "2015"
+				},
+				"endDate": {
+					"year": 2017,
+					"text": "2017"
+				},
+				"schoolLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_400_400/company-logo_400_400/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=PvySeKvgcA2zzttdwwEzn9NqFaVjezQ2tGaf_2Y8GJg",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_400_400/company-logo_400_400/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=PvySeKvgcA2zzttdwwEzn9NqFaVjezQ2tGaf_2Y8GJg",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_200_200/company-logo_200_200/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=ZiHRzOQT9MeiPZeKJu65Lcd8x5VqcAh4tHuv5XjRqZ0",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_100_100/company-logo_100_100/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=ShiRSxBLufukLjfbK6_cx-CpVKxQAeZZFbchRF7ciug",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			}
+		],
+		"profileActions": [],
+		"profilePicture": {
+			"url": "https://media.licdn.com/dms/image/v2/D5603AQFW3clYjUdDvw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1701262827742?e=1798070400&v=beta&t=dpwau3vrEei0CTFyeiNX79iIoAnsTUlm_6NBTOBhnb8",
+			"sizes": [
+				{
+					"url": "https://media.licdn.com/dms/image/v2/D5603AQFW3clYjUdDvw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1701262827742?e=1798070400&v=beta&t=dpwau3vrEei0CTFyeiNX79iIoAnsTUlm_6NBTOBhnb8",
+					"width": 800,
+					"height": 800
+				},
+				{
+					"url": "https://media.licdn.com/dms/image/v2/D5603AQFW3clYjUdDvw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1701262827742?e=1798070400&v=beta&t=ty_Va4GpjFqsY0uh_MOTf7-QpIdHWPD6R4B9Rw3mJkY",
+					"width": 400,
+					"height": 400
+				},
+				{
+					"url": "https://media.licdn.com/dms/image/v2/D5603AQFW3clYjUdDvw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1701262827742?e=1798070400&v=beta&t=fY2lvJzvNcQhC2lC98cxuEHdOX2BTUpbe7e3LRKcOb0",
+					"width": 200,
+					"height": 200
+				},
+				{
+					"url": "https://media.licdn.com/dms/image/v2/D5603AQFW3clYjUdDvw/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1701262827742?e=1798070400&v=beta&t=vcKlC02xZ4gHYHG_l3LhHW-NvnKtp5d29NfZIai0CLs",
+					"width": 100,
+					"height": 100
+				}
+			]
+		},
+		"coverPicture": {
+			"url": "https://media.licdn.com/dms/image/v2/D5616AQGvliXqTzjUjg/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1707876798112?e=1798070400&v=beta&t=XBcUOK8-dcaRO5HC6ac7JdYtG3ezSzi9ZHysAClFeu8",
+			"sizes": [
+				{
+					"url": "https://media.licdn.com/dms/image/v2/D5616AQGvliXqTzjUjg/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1707876798112?e=1798070400&v=beta&t=XBcUOK8-dcaRO5HC6ac7JdYtG3ezSzi9ZHysAClFeu8",
+					"width": 1054,
+					"height": 264
+				},
+				{
+					"url": "https://media.licdn.com/dms/image/v2/D5616AQGvliXqTzjUjg/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1707876798112?e=1798070400&v=beta&t=GnWeuL45Eqt83agr9xElQwehIG8Q_KILokVsQX6XzvY",
+					"width": 798,
+					"height": 200
+				}
+			]
+		},
+		"photo": "https://media.licdn.com/dms/image/v2/D5603AQFW3clYjUdDvw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1701262827742?e=1798070400&v=beta&t=dpwau3vrEei0CTFyeiNX79iIoAnsTUlm_6NBTOBhnb8",
+		"profileLocales": [
+			{
+				"country": "US",
+				"language": "en"
+			}
+		],
+		"primaryLocale": {
+			"country": "US",
+			"language": "en"
+		},
+		"multiLocaleHeadline": [
+			{
+				"headline": "Sr. Software Engineer @ P.J. Wallbank Springs, Inc.",
+				"locale": "en_US"
+			}
+		],
+		"services": null,
+		"experience": [
+			{
+				"position": "Sr. Software Engineer",
+				"location": null,
+				"employmentType": "Full-time",
+				"workplaceType": "Remote",
+				"companyName": "PJ Wallbank Springs, Inc.",
+				"companyUniversalName": "p-j-wallbank-springs-inc-",
+				"companyLinkedinUrl": "https://www.linkedin.com/company/p-j-wallbank-springs-inc-/",
+				"companyId": "3263265",
+				"duration": "1 yr 11 mos",
+				"description": null,
+				"skills": null,
+				"experienceGroupId": "b985a84ff9ca6b0b7b699da2a0fc240a78bc62c3",
+				"startDate": {
+					"month": "Feb",
+					"year": 2025,
+					"text": "Feb 2025"
+				},
+				"endDate": {
+					"text": "Present"
+				},
+				"companyLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_400_400/company-logo_400_400/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=X8VP2jA29dGO_JVVLwTuYAldxDPWO4JOfaNzAAbwgFg",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_400_400/company-logo_400_400/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=X8VP2jA29dGO_JVVLwTuYAldxDPWO4JOfaNzAAbwgFg",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_200_200/company-logo_200_200/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=XkUZPgwrvfehh2o6N5SMj4-qVc_nKQW9p4ToejQJqLw",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_100_100/company-logo_100_100/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=j-IWamimtEHBfY_tKNRsvpVr8FeMVmK25vr9bZ3fyvo",
+							"width": 100,
+							"height": 100
+						}
+					]
+				},
+				"geoId": null
+			},
+			{
+				"position": "Senior Software Developer",
+				"location": null,
+				"employmentType": "Full-time",
+				"workplaceType": null,
+				"companyName": "PJ Wallbank Springs, Inc.",
+				"companyUniversalName": "p-j-wallbank-springs-inc-",
+				"companyLinkedinUrl": "https://www.linkedin.com/company/p-j-wallbank-springs-inc-/",
+				"companyId": "3263265",
+				"duration": "2 yrs 4 mos",
+				"description": "•\tDeveloped an internal web app to monitor production KPIs by integrating multiple data sources (Epicor, ADP, PLC machine data).\n\n•\tCreated dashboards and operator interfaces for comprehensive production reporting.\n\n•\tDesigned and implemented new tools/apps to monitor real-time machine data, enhancing operational efficiency.\n\n•\tIntegrated Tulip and Epicor to develop dynamic work instructions, streamlining production processes.",
+				"skills": null,
+				"experienceGroupId": "b985a84ff9ca6b0b7b699da2a0fc240a78bc62c3",
+				"startDate": {
+					"month": "Nov",
+					"year": 2022,
+					"text": "Nov 2022"
+				},
+				"endDate": {
+					"month": "Feb",
+					"year": 2025,
+					"text": "Feb 2025"
+				},
+				"companyLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_400_400/company-logo_400_400/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=X8VP2jA29dGO_JVVLwTuYAldxDPWO4JOfaNzAAbwgFg",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_400_400/company-logo_400_400/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=X8VP2jA29dGO_JVVLwTuYAldxDPWO4JOfaNzAAbwgFg",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_200_200/company-logo_200_200/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=XkUZPgwrvfehh2o6N5SMj4-qVc_nKQW9p4ToejQJqLw",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQGltGv89IZ6PQ/company-logo_100_100/company-logo_100_100/0/1639152556533/p_j_wallbank_springs_inc__logo?e=1798070400&v=beta&t=j-IWamimtEHBfY_tKNRsvpVr8FeMVmK25vr9bZ3fyvo",
+							"width": 100,
+							"height": 100
+						}
+					]
+				},
+				"geoId": null
+			},
+			{
+				"position": "Senior Software Developer",
+				"location": null,
+				"employmentType": "Full-time",
+				"workplaceType": null,
+				"companyName": "Edison Manufacturing and Engineering",
+				"companyUniversalName": "edison-manufacturing-and-engineering",
+				"companyLinkedinUrl": "https://www.linkedin.com/company/edison-manufacturing-and-engineering/",
+				"companyId": "70992427",
+				"duration": "2 yrs 4 mos",
+				"description": null,
+				"skills": null,
+				"startDate": {
+					"month": "Nov",
+					"year": 2022,
+					"text": "Nov 2022"
+				},
+				"endDate": {
+					"month": "Feb",
+					"year": 2025,
+					"text": "Feb 2025"
+				},
+				"companyLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4D0BAQGbNpiLekO2Yg/company-logo_400_400/company-logo_400_400/0/1631293413455/edison_manufacturing_and_engineering_logo?e=1798070400&v=beta&t=AR86xN4ydxXjFsl1bMvZdfKKV7KB2jNpG0yiUVMg_4g",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4D0BAQGbNpiLekO2Yg/company-logo_400_400/company-logo_400_400/0/1631293413455/edison_manufacturing_and_engineering_logo?e=1798070400&v=beta&t=AR86xN4ydxXjFsl1bMvZdfKKV7KB2jNpG0yiUVMg_4g",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4D0BAQGbNpiLekO2Yg/company-logo_200_200/company-logo_200_200/0/1631293413455/edison_manufacturing_and_engineering_logo?e=1798070400&v=beta&t=LE2Z-dJcsDoWp4LwTaZU6ERxDCsFSSy7rOVg47pARwI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4D0BAQGbNpiLekO2Yg/company-logo_100_100/company-logo_100_100/0/1631293413455/edison_manufacturing_and_engineering_logo?e=1798070400&v=beta&t=jXAfj0Fg6NijnrEPpGkUs7V3kXvHgxNhK4scnKAI1qI",
+							"width": 100,
+							"height": 100
+						}
+					]
+				},
+				"geoId": null
+			},
+			{
+				"position": "Software Developer",
+				"location": null,
+				"employmentType": "Full-time",
+				"workplaceType": null,
+				"companyName": "Tenneco",
+				"companyUniversalName": "tenneco",
+				"companyLinkedinUrl": "https://www.linkedin.com/company/tenneco/",
+				"companyId": "166331",
+				"duration": "11 mos",
+				"description": "• Collaborated as the lead developer within a cross-functional team to design and develop a job order system for Tenneco's Bearings division. Streamlining job order management across multiple plants, our application replaced a shared Excel file, automating processes and improving response times for efficient global operations.\n\n• Played a pivotal role in designing and developing a project tracker for the Technology department. Working closely with the team, we created a comprehensive tool to monitor and track project progress, ensuring timely milestones and streamlined project management.\n\n• Made significant contributions to the development of a Manufacturing Best Practice Application. Collaborating with colleagues, we built a user-friendly platform for sharing work instructions and knowledge documents, enhancing collaboration and fostering continuous improvement.\n\n• Led the development efforts in creating a Piston Traceability Application, leveraging PLC machine signals and OPC data. Our application provided real-time tracking and detailed information, optimizing process efficiency and quality control.\n\n• Collaborated with experts to develop a Fleet Management system, centralizing machine configurations for NDT machines. This team effort resulted in an efficient setup and configuration process, serving as a reliable resource for machine-related information.",
+				"skills": null,
+				"experienceGroupId": "0f9f7dc6b9ad1e285ded33431e1edc9c8cb3e6f5",
+				"startDate": {
+					"month": "Jan",
+					"year": 2022,
+					"text": "Jan 2022"
+				},
+				"endDate": {
+					"month": "Nov",
+					"year": 2022,
+					"text": "Nov 2022"
+				},
+				"companyLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_400_400/company-logo_400_400/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=1Gi6rk56iNqsJDbccn_k2ex_UDvVxA2bYDMLemYZjyM",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_400_400/company-logo_400_400/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=1Gi6rk56iNqsJDbccn_k2ex_UDvVxA2bYDMLemYZjyM",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_200_200/company-logo_200_200/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=v-Olf5A8mkciDuesRlPKobekBW11gjykMBiD_dBEZ18",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_100_100/company-logo_100_100/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=oK33InvAC3jxYH0LkIz6g73LYXUD9HrgOiqZf5oRO30",
+							"width": 100,
+							"height": 100
+						}
+					]
+				},
+				"geoId": null
+			},
+			{
+				"position": "Application Developer - Global Projects",
+				"location": "United States",
+				"employmentType": "Full-time",
+				"workplaceType": null,
+				"companyName": "Tenneco",
+				"companyUniversalName": "tenneco",
+				"companyLinkedinUrl": "https://www.linkedin.com/company/tenneco/",
+				"companyId": "166331",
+				"duration": "1 yr",
+				"description": "• Worked closely with the Global Technology team to successfully migrate an existing analytic desktop application to a web-based version, resulting in substantial improvements in performance, maintainability, and scalability.\n\n• Jointly implemented a robust software architecture and design to optimize the maintainability and scalability of applications, leveraging the collective expertise of the team.\n\n• Collaboratively developed and maintained critical applications and features, ensuring alignment with evolving business requirements and leveraging the diverse skills and perspectives of the team.\n\n• Engaged in delivering impactful presentations of findings and solutions to senior executives and stakeholders, effectively communicating complex technical concepts as a cohesive team.\n\n• As a team, conducted thorough maintenance and rewriting of legacy code to ensure adherence to modern development standards, maximizing system efficiency and leveraging the collective expertise of the team to overcome challenges.",
+				"skills": null,
+				"experienceGroupId": "0f9f7dc6b9ad1e285ded33431e1edc9c8cb3e6f5",
+				"startDate": {
+					"month": "Feb",
+					"year": 2021,
+					"text": "Feb 2021"
+				},
+				"endDate": {
+					"month": "Jan",
+					"year": 2022,
+					"text": "Jan 2022"
+				},
+				"companyLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_400_400/company-logo_400_400/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=1Gi6rk56iNqsJDbccn_k2ex_UDvVxA2bYDMLemYZjyM",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_400_400/company-logo_400_400/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=1Gi6rk56iNqsJDbccn_k2ex_UDvVxA2bYDMLemYZjyM",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_200_200/company-logo_200_200/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=v-Olf5A8mkciDuesRlPKobekBW11gjykMBiD_dBEZ18",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D4E0BAQHH_-8w5BT7jg/company-logo_100_100/company-logo_100_100/0/1714055684412/tenneco_logo?e=1798070400&v=beta&t=oK33InvAC3jxYH0LkIz6g73LYXUD9HrgOiqZf5oRO30",
+							"width": 100,
+							"height": 100
+						}
+					]
+				},
+				"geoId": "103644278"
+			},
+			{
+				"position": "Application Developer",
+				"location": "South Bend-Mishawaka Region",
+				"employmentType": "Full-time",
+				"workplaceType": null,
+				"companyName": "Federal-Mogul Powertrain",
+				"companyUniversalName": null,
+				"companyLinkedinUrl": "https://www.linkedin.com/company/163778/",
+				"companyId": "163778",
+				"duration": "2 yrs",
+				"description": "• Spearheaded end-to-end planning, design, development, testing, and maintenance of mission-critical internal web applications for the organization.\n\n• Implemented KPI dashboards to provide actionable insights, driving improved production levels and fostering a culture of high performance.\n\n• Developed a highly efficient web-based downtime tracking system, resulting in a remarkable 50% increase in data transparency.\n\n• Designed and implemented a cutting-edge digital paging system, achieving a significant 25% reduction in team reaction time.\n\n• Led the front-end development of a purchase order system utilizing SAP Fiori / SAPUI5, ensuring seamless integration and optimal user experience.\n\n• Thrived in a fast-paced environment, demonstrating adaptability and delivering exceptional results within demanding timelines.\n\n• Collaborated effectively both independently and as part of a cohesive team, leveraging strong problem-solving skills to overcome challenges.\n\n• Demonstrated excellent organizational abilities, prioritizing tasks effectively and consistently delivering assignments with utmost efficiency.",
+				"skills": null,
+				"experienceGroupId": "2c0fbb716a140effda2837d9491d5d13982c2f80",
+				"startDate": {
+					"month": "Mar",
+					"year": 2019,
+					"text": "Mar 2019"
+				},
+				"endDate": {
+					"month": "Feb",
+					"year": 2021,
+					"text": "Feb 2021"
+				},
+				"companyLogo": null,
+				"geoId": "90000780"
+			},
+			{
+				"position": "Computer Integrated Manufacturing Support",
+				"location": "South Bend-Mishawaka Region",
+				"employmentType": "Full-time",
+				"workplaceType": null,
+				"companyName": "Federal-Mogul Powertrain",
+				"companyUniversalName": null,
+				"companyLinkedinUrl": "https://www.linkedin.com/company/163778/",
+				"companyId": "163778",
+				"duration": "2 yrs 5 mos",
+				"description": "• Successfully designed and developed a web-based Hour by Hour system, replacing an outdated paper-based system and generating monthly savings of $2,500 in printing expenses.\n\n• Implemented a highly effective web-based Safety Incident Tracking system, significantly enhancing safety communication across the entire plant.\n\n• Developed a robust web-based Quality Alert System, resulting in an impressive 80% increase in communication between quality engineers and inspectors regarding quality issues.\n\n• Undertook the conversion of a legacy ASP application into ASP.NET MVC, leveraging modern front-end technologies to achieve notable gains in operational efficiency.",
+				"skills": null,
+				"experienceGroupId": "2c0fbb716a140effda2837d9491d5d13982c2f80",
+				"startDate": {
+					"month": "Nov",
+					"year": 2016,
+					"text": "Nov 2016"
+				},
+				"endDate": {
+					"month": "Mar",
+					"year": 2019,
+					"text": "Mar 2019"
+				},
+				"companyLogo": null,
+				"geoId": "90000780"
+			},
+			{
+				"position": "Document Control Administrator",
+				"location": null,
+				"employmentType": "Full-time",
+				"workplaceType": null,
+				"companyName": "Federal-Mogul Powertrain",
+				"companyUniversalName": null,
+				"companyLinkedinUrl": "https://www.linkedin.com/company/163778/",
+				"companyId": "163778",
+				"duration": "1 yr 5 mos",
+				"description": "• Developed Microsoft Excel and Access applications to streamline data entry and reporting processes, effectively managing production data.\n\n• Held the responsibility of creating new part numbers in SAP (MM), ensuring accurate and efficient management of product inventory and documentation.",
+				"skills": null,
+				"startDate": {
+					"month": "Nov",
+					"year": 2014,
+					"text": "Nov 2014"
+				},
+				"endDate": {
+					"month": "Mar",
+					"year": 2016,
+					"text": "Mar 2016"
+				},
+				"companyLogo": null,
+				"geoId": null
+			},
+			{
+				"position": "IT Support Technician",
+				"location": null,
+				"employmentType": "Part-time",
+				"workplaceType": null,
+				"companyName": "Genstar Printing",
+				"companyUniversalName": null,
+				"companyLinkedinUrl": null,
+				"companyId": null,
+				"duration": "1 yr",
+				"description": "• Provide comprehensive oversight of daily computer performance, ensuring optimal functionality and addressing any issues that arise promptly and effectively.\n\n• Generate and deliver detailed technical reports, while also overseeing the installation of new software for computer users.\n\n• Conduct diagnostic tests and implement necessary solutions to resolve technical issues, while also staying proactive in installing software updates.\n\n• Take responsibility for the setup of new equipment, perform minor repair work, maintain accurate service records, and provide training to others on hardware and software usage.",
+				"skills": null,
+				"startDate": {
+					"text": "2012",
+					"year": 2012
+				},
+				"endDate": {
+					"text": "2013",
+					"year": 2013
+				},
+				"companyLogo": null,
+				"geoId": null
+			}
+		],
+		"education": [
+			{
+				"schoolName": "Indiana University South Bend",
+				"description": null,
+				"insights": null,
+				"grade": null,
+				"skills": null,
+				"schoolLinkedinUrl": "https://www.linkedin.com/company/29519/",
+				"schoolId": "29519",
+				"degree": "Bachelor’s Degree",
+				"fieldOfStudy": "Management Information Systems, General",
+				"period": "2015 - 2017",
+				"startDate": {
+					"year": 2015,
+					"text": "2015"
+				},
+				"endDate": {
+					"year": 2017,
+					"text": "2017"
+				},
+				"schoolLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_400_400/company-logo_400_400/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=PvySeKvgcA2zzttdwwEzn9NqFaVjezQ2tGaf_2Y8GJg",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_400_400/company-logo_400_400/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=PvySeKvgcA2zzttdwwEzn9NqFaVjezQ2tGaf_2Y8GJg",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_200_200/company-logo_200_200/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=ZiHRzOQT9MeiPZeKJu65Lcd8x5VqcAh4tHuv5XjRqZ0",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQH4bvz2wco1kA/company-logo_100_100/company-logo_100_100/0/1692193388432/indiana_university_south_bend_logo?e=1798070400&v=beta&t=ShiRSxBLufukLjfbK6_cx-CpVKxQAeZZFbchRF7ciug",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"schoolName": "AMA University",
+				"description": null,
+				"insights": null,
+				"grade": null,
+				"skills": null,
+				"schoolLinkedinUrl": "https://www.linkedin.com/company/15095669/",
+				"schoolId": "15095669",
+				"degree": "Bachelor of Science (B.S.)",
+				"fieldOfStudy": "Information Technology",
+				"period": "2007 - 2013",
+				"startDate": {
+					"year": 2007,
+					"text": "2007"
+				},
+				"endDate": {
+					"year": 2013,
+					"text": "2013"
+				},
+				"schoolLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4E0BAQHnvI_zx0ClHw/company-logo_400_400/company-logo_400_400/0/1630566879995/ama_university_logo?e=1798070400&v=beta&t=iVNLb1yV4pFj05nYNPVtoQN4-4cBwHYAWBbI_T6A4JU",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQHnvI_zx0ClHw/company-logo_400_400/company-logo_400_400/0/1630566879995/ama_university_logo?e=1798070400&v=beta&t=iVNLb1yV4pFj05nYNPVtoQN4-4cBwHYAWBbI_T6A4JU",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQHnvI_zx0ClHw/company-logo_200_200/company-logo_200_200/0/1630566879995/ama_university_logo?e=1798070400&v=beta&t=kbphFpz27ihM9EUqATb9tKcf4uxmyTZY7vlfqKoiASM",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQHnvI_zx0ClHw/company-logo_100_100/company-logo_100_100/0/1630566879995/ama_university_logo?e=1798070400&v=beta&t=Qm-5SZ3Jcs-SrYpoemqVrpWK7vcatAE3DQHS98bt4fY",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			}
+		],
+		"certifications": [
+			{
+				"title": "Design Prompts for Everyday Work Tasks",
+				"issuedBy": "Google",
+				"issuedAt": "Mar 2026",
+				"link": "https://www.coursera.org/account/accomplishments/records/I7XZ0K9BRHGD",
+				"credentialId": "I7XZ0K9BRHGD",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Design Prompts for Everyday Work Tasks",
+				"issuedBy": "Google",
+				"issuedAt": "Mar 2026",
+				"link": "https://www.coursera.org/account/accomplishments/records/I7XZ0K9BRHGD",
+				"credentialId": "I7XZ0K9BRHGD",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Google Prompting Essentials Specialization",
+				"issuedBy": "Google",
+				"issuedAt": "Mar 2026",
+				"link": "https://www.coursera.org/account/accomplishments/specialization/3DUDEH97YXZH",
+				"credentialId": "3DUDEH97YXZH",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Speed Up Data Analysis and Presentation Building",
+				"issuedBy": "Google",
+				"issuedAt": "Mar 2026",
+				"link": "https://www.coursera.org/account/accomplishments/records/8JO4F9S2B7VZ",
+				"credentialId": "8JO4F9S2B7VZ",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Use AI as a Creative or Expert Partner",
+				"issuedBy": "Google",
+				"issuedAt": "Mar 2026",
+				"link": "https://www.coursera.org/account/accomplishments/records/WJZG7C8O3KAN",
+				"credentialId": "WJZG7C8O3KAN",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Start Writing Prompts like a Pro",
+				"issuedBy": "Google",
+				"issuedAt": "Feb 2026",
+				"link": "https://www.coursera.org/account/accomplishments/records/14GFWAMFJ7LO",
+				"credentialId": "14GFWAMFJ7LO",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Start Writing Prompts like a Pro",
+				"issuedBy": "Google",
+				"issuedAt": "Feb 2026",
+				"link": "https://www.coursera.org/account/accomplishments/records/14GFWAMFJ7LO",
+				"credentialId": "14GFWAMFJ7LO",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Supervised Machine Learning: Regression and Classification ",
+				"issuedBy": "DeepLearning.AI, Stanford University",
+				"issuedAt": "Apr 2025",
+				"link": "https://www.coursera.org/account/accomplishments/records/3BGBRMDAVFUF",
+				"credentialId": "3BGBRMDAVFUF",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "AI For Everyone",
+				"issuedBy": "DeepLearning.AI",
+				"issuedAt": "Jan 2025",
+				"link": "https://www.coursera.org/account/accomplishments/records/L0FT3DJ3Z5K5",
+				"credentialId": "L0FT3DJ3Z5K5",
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "Evolve Web Apps with SAPUI5",
+				"issuedBy": "SAP",
+				"issuedAt": "Jun 2019",
+				"link": null,
+				"credentialId": null,
+				"issuedByLink": null,
+				"issuedByLogo": {
+					"url": null,
+					"sizes": []
+				}
+			},
+			{
+				"title": "JavaScript: Classes",
+				"issuedBy": "LinkedIn",
+				"issuedAt": "May 2019",
+				"link": "https://www.linkedin.com/learning/certificates/a7925fb2529d01d969c02cd0fbf9222e2adc55ec638231342d54220b53cd74af?trk=backfilled_certificate",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/1337/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_200_200/company-logo_200_200/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=uDdTZ8g0OVWd4DpHyFVJIysK5CXBdajgtEz9OtYIHUI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=XXwmOTCmD1bpCpPALVpQ9uGhsdG0nyko35UE0pX-70E",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "JavaScript: Closures",
+				"issuedBy": "LinkedIn",
+				"issuedAt": "May 2019",
+				"link": "https://www.linkedin.com/learning/certificates/fe456237583553a8ce0af7b50f62ca1361333f0cb7f7ed280172031ce58c3610?trk=backfilled_certificate",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/1337/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_200_200/company-logo_200_200/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=uDdTZ8g0OVWd4DpHyFVJIysK5CXBdajgtEz9OtYIHUI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=XXwmOTCmD1bpCpPALVpQ9uGhsdG0nyko35UE0pX-70E",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "JavaScript: Patterns",
+				"issuedBy": "LinkedIn",
+				"issuedAt": "May 2019",
+				"link": "https://www.linkedin.com/learning/certificates/48514b44b3d3656c33251bc16dfde77d2e2fd2396f41a00d73613332a50e52bb?trk=backfilled_certificate",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/1337/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_200_200/company-logo_200_200/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=uDdTZ8g0OVWd4DpHyFVJIysK5CXBdajgtEz9OtYIHUI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=XXwmOTCmD1bpCpPALVpQ9uGhsdG0nyko35UE0pX-70E",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "Learning Functional Programming with JavaScript",
+				"issuedBy": "LinkedIn",
+				"issuedAt": "May 2019",
+				"link": "https://www.linkedin.com/learning/certificates/85eff0f2fc0513157363a3962100c32600677c1449fba5f944801c7f13ab304c?trk=backfilled_certificate",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/1337/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_200_200/company-logo_200_200/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=uDdTZ8g0OVWd4DpHyFVJIysK5CXBdajgtEz9OtYIHUI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=XXwmOTCmD1bpCpPALVpQ9uGhsdG0nyko35UE0pX-70E",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "Learning npm the Node Package Manager",
+				"issuedBy": "LinkedIn",
+				"issuedAt": "May 2019",
+				"link": "https://www.linkedin.com/learning/certificates/52dbbe3f6d35e4032ab4e3395021d45f389a76bb98c10ebffe90a8ce98283b99?trk=backfilled_certificate",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/1337/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_200_200/company-logo_200_200/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=uDdTZ8g0OVWd4DpHyFVJIysK5CXBdajgtEz9OtYIHUI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=XXwmOTCmD1bpCpPALVpQ9uGhsdG0nyko35UE0pX-70E",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "Node.js Essential Training",
+				"issuedBy": "LinkedIn",
+				"issuedAt": "May 2019",
+				"link": "https://www.linkedin.com/learning/certificates/0f02a3c12bfc725af415aae22bb89aa57dcb5ee82b1a664b1e0fd0a666cc8b6f?trk=backfilled_certificate",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/1337/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_200_200/company-logo_200_200/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=uDdTZ8g0OVWd4DpHyFVJIysK5CXBdajgtEz9OtYIHUI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=XXwmOTCmD1bpCpPALVpQ9uGhsdG0nyko35UE0pX-70E",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "C# Essential Training: 1 Syntax and Object Oriented Programming",
+				"issuedBy": "LinkedIn",
+				"issuedAt": "Mar 2019",
+				"link": "https://www.linkedin.com/learning/certificates/014de8a0a6dbd9baf5454c9f5f0e6477590f8c192b6a1830a8fea403115d58d3?trk=backfilled_certificate",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/1337/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_400_400/company-logo_400_400/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=Q1uOldSF0NbtYR9tWdfLNfgRqgQ2tmzBBuvp4Hv6tAw",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_200_200/company-logo_200_200/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=uDdTZ8g0OVWd4DpHyFVJIysK5CXBdajgtEz9OtYIHUI",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=1798070400&v=beta&t=XXwmOTCmD1bpCpPALVpQ9uGhsdG0nyko35UE0pX-70E",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "Express Essential Training",
+				"issuedBy": "Lynda.com",
+				"issuedAt": "Sep 2018",
+				"link": "http://www.lynda.com/Node-js-tutorials/Express-Essential-Training/679637-2.html",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/39939/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_400_400/company-logo_400_400/0/1631320875045?e=1798070400&v=beta&t=tvfxLBeAHf-ahd97KtWi__GJi0s9X1lTlwecuuvLDwk",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_400_400/company-logo_400_400/0/1631320875045?e=1798070400&v=beta&t=tvfxLBeAHf-ahd97KtWi__GJi0s9X1lTlwecuuvLDwk",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_200_200/company-logo_200_200/0/1631320875045?e=1798070400&v=beta&t=FJss7PAdRiDkivuE4x0qCukL2SguQpW0MMagzH7KYME",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_100_100/company-logo_100_100/0/1631320875045?e=1798070400&v=beta&t=E_bYp4SvJNw7YjsZ_l_qHKjMoT8yTST-pxOscmwanLQ",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "Learning ECMAScript 6",
+				"issuedBy": "Lynda.com",
+				"issuedAt": "Jun 2018",
+				"link": "http://www.lynda.com/JavaScript-tutorials/Learning-ECMAScript-6/424003-2.html",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/39939/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_400_400/company-logo_400_400/0/1631320875045?e=1798070400&v=beta&t=tvfxLBeAHf-ahd97KtWi__GJi0s9X1lTlwecuuvLDwk",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_400_400/company-logo_400_400/0/1631320875045?e=1798070400&v=beta&t=tvfxLBeAHf-ahd97KtWi__GJi0s9X1lTlwecuuvLDwk",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_200_200/company-logo_200_200/0/1631320875045?e=1798070400&v=beta&t=FJss7PAdRiDkivuE4x0qCukL2SguQpW0MMagzH7KYME",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_100_100/company-logo_100_100/0/1631320875045?e=1798070400&v=beta&t=E_bYp4SvJNw7YjsZ_l_qHKjMoT8yTST-pxOscmwanLQ",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			},
+			{
+				"title": "JavaScript Essential Training",
+				"issuedBy": "Lynda.com",
+				"issuedAt": "May 2018",
+				"link": "http://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html",
+				"credentialId": null,
+				"issuedByLink": "https://www.linkedin.com/company/39939/",
+				"issuedByLogo": {
+					"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_400_400/company-logo_400_400/0/1631320875045?e=1798070400&v=beta&t=tvfxLBeAHf-ahd97KtWi__GJi0s9X1lTlwecuuvLDwk",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_400_400/company-logo_400_400/0/1631320875045?e=1798070400&v=beta&t=tvfxLBeAHf-ahd97KtWi__GJi0s9X1lTlwecuuvLDwk",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_200_200/company-logo_200_200/0/1631320875045?e=1798070400&v=beta&t=FJss7PAdRiDkivuE4x0qCukL2SguQpW0MMagzH7KYME",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQFfDMello2Gtg/company-logo_100_100/company-logo_100_100/0/1631320875045?e=1798070400&v=beta&t=E_bYp4SvJNw7YjsZ_l_qHKjMoT8yTST-pxOscmwanLQ",
+							"width": 100,
+							"height": 100
+						}
+					]
+				}
+			}
+		],
+		"projects": [],
+		"volunteering": [],
+		"receivedRecommendations": [
+			{
+				"givenBy": "David Gierke",
+				"givenAt": "April 14, 2016",
+				"givenByLink": "https://www.linkedin.com/in/david-gierke-16432644",
+				"givenByHeadline": "Manufacturing Manager at Howmet Aerospace",
+				"givenByPicture": null,
+				"description": "Aebbie is a great worker. Very detailed oriented. Always comes through."
+			}
+		],
+		"skills": [
+			{
+				"name": "Prompt Engineering",
+				"positions": ["Start Writing Prompts like a Pro"]
+			},
+			{
+				"name": "Prompt Writing",
+				"positions": ["Start Writing Prompts like a Pro"]
+			},
+			{
+				"name": "AI sdk",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Model Context Protocol (MCP)"
+			},
+			{
+				"name": "Docker",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "LangChain",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Ollama",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Large Language Models (LLM)",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Azure AI Foundry",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Ai sdk",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Systems Design",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Software Architecture",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "OPC Unified Architecture (OPC UA)",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Programmable Logic Controller (PLC)"
+			},
+			{
+				"name": "Real-time Monitoring",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Software Infrastructure",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Epicor ERP",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "OpenAI API",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Azure DevOps Services",
+				"positions": [
+					"2 experiences across P.J. Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "Next.js",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "Apollo GraphQL",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "GraphQL",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "Front-End Development",
+				"positions": [
+					"Senior Software Developer at P.J. Wallbank Springs, Inc."
+				]
+			},
+			{
+				"name": "Microsoft Azure",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "Azure Functions",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "Azure",
+				"positions": [
+					"Senior Software Developer at P.J. Wallbank Springs, Inc."
+				]
+			},
+			{
+				"name": "Azure DevOps",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "Linux",
+				"positions": [
+					"Senior Software Developer at P.J. Wallbank Springs, Inc."
+				]
+			},
+			{
+				"name": "C#",
+				"positions": [
+					"Senior Software Developer at P.J. Wallbank Springs, Inc.",
+					"Passed LinkedIn Skill Assessment"
+				],
+				"endorsements": "1 endorsement"
+			},
+			{
+				"name": "ASP.NET MVC",
+				"endorsements": "1 endorsement"
+			},
+			{
+				"name": "ASP.NET",
+				"endorsements": "1 endorsement"
+			},
+			{
+				"name": "Database Design"
+			},
+			{
+				"name": "Software Design",
+				"positions": ["Sr. Software Engineer at PJ Wallbank Springs, Inc."]
+			},
+			{
+				"name": "Software Development"
+			},
+			{
+				"name": "HTML5"
+			},
+			{
+				"name": "Cascading Style Sheets (CSS)",
+				"positions": ["Passed LinkedIn Skill Assessment"]
+			},
+			{
+				"name": "SASS"
+			},
+			{
+				"name": "JavaScript",
+				"positions": ["Passed LinkedIn Skill Assessment"]
+			},
+			{
+				"name": "React.js",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				]
+			},
+			{
+				"name": "Redux.js"
+			},
+			{
+				"name": "Git"
+			},
+			{
+				"name": "Github"
+			},
+			{
+				"name": "SQL"
+			},
+			{
+				"name": "Microsoft SQL Server",
+				"positions": [
+					"2 experiences across PJ Wallbank Springs, Inc. and 1 other company"
+				],
+				"endorsements": "2 endorsements"
+			},
+			{
+				"name": "Transact-SQL (T-SQL)"
+			},
+			{
+				"name": "Visual Basic for Applications (VBA)"
+			},
+			{
+				"name": "Node.js"
+			},
+			{
+				"name": "Visual Studio"
+			},
+			{
+				"name": ".NET Framework"
+			},
+			{
+				"name": "Visual Basic",
+				"endorsements": "2 endorsements"
+			}
+		],
+		"publications": [],
+		"courses": [],
+		"patents": [],
+		"honorsAndAwards": [],
+		"languages": [],
+		"organizations": [],
+		"causes": [
+			"Economic Empowerment",
+			"Science and Technology",
+			"Social Services"
+		],
+		"featured": null,
+		"composeOptionType": "UPSELL",
+		"moreProfiles": [
+			{
+				"id": "ACoAAB2lpMgB5UzTrq00F3PfiyI4LEjRzcrayWg",
+				"firstName": "Kevin",
+				"lastName": "Boyea",
+				"position": "Director of Manufacturing Operations and IT | Connecting People, Technology & Manufacturing Performance",
+				"publicIdentifier": "kevin-boyea-3206b011a",
+				"linkedinUrl": "https://www.linkedin.com/in/kevin-boyea-3206b011a"
+			},
+			{
+				"id": "ACoAAArDB_4B6zWIkacdb1kw9tnKkjTUBppCaLw",
+				"firstName": "Jeffrey",
+				"lastName": "Bajit",
+				"position": "Senior System Engineer @ Solution Source | SuiteCloud Development Framework, SuiteTalk",
+				"publicIdentifier": "jef-r-bjt",
+				"linkedinUrl": "https://www.linkedin.com/in/jef-r-bjt"
+			},
+			{
+				"id": "ACoAAA_jJk8BSumQI2UyeB--544Nc4nzhnaCY_M",
+				"firstName": "James",
+				"lastName": "Maggs",
+				"position": "Experienced professional with 20+ years in leadership, operations, process improvement, scheduling, reporting, budgeting, HR, data analysis, ERP systems, and AI tools, with strong communication and organizational skills.",
+				"publicIdentifier": "james-maggs-4bb32275",
+				"linkedinUrl": "https://www.linkedin.com/in/james-maggs-4bb32275"
+			},
+			{
+				"id": "ACoAAFsgGkIB3sRawvNA7HAl7VwocArKZbMys6o",
+				"firstName": "Kingsley",
+				"lastName": "Kings",
+				"position": "Finding ways to make an impact ",
+				"publicIdentifier": "thekingsleykings",
+				"linkedinUrl": "https://www.linkedin.com/in/thekingsleykings"
+			},
+			{
+				"id": "ACoAAAMV6esB31LQXanPkOkKWPG-N0XHZko5Fl8",
+				"firstName": "Dana",
+				"lastName": "Vrajitoru",
+				"position": "Associate Professor at Indiana University South Bend",
+				"publicIdentifier": "dana-vrajitoru-26340615",
+				"linkedinUrl": "https://www.linkedin.com/in/dana-vrajitoru-26340615"
+			},
+			{
+				"id": "ACoAAAAVZPIBmIAqQ6jP7xqfp-4TzAAVTJb5ROA",
+				"firstName": "Hossein",
+				"lastName": "Hakimzadeh",
+				"position": "Associate Professor of Computer Science",
+				"publicIdentifier": "hossein-hakimzadeh-496577",
+				"linkedinUrl": "https://www.linkedin.com/in/hossein-hakimzadeh-496577"
+			},
+			{
+				"id": "ACoAAAD4hiwBeJtzyWCK5t6-hbJIN_5gTA64FIc",
+				"firstName": "Hang",
+				"lastName": "Dinh",
+				"position": "Co-Founder of ExtentWorld | Associate Professor of Computer and Information Sciences at IU South Bend",
+				"publicIdentifier": "hangd",
+				"linkedinUrl": "https://www.linkedin.com/in/hangd"
+			},
+			{
+				"id": "ACoAAENvraEBPhSaP4eaiTBfN6PxqHTRae7m-gE",
+				"firstName": "Vuanh",
+				"lastName": "N.",
+				"position": "Software Developer",
+				"publicIdentifier": "v-ngyn",
+				"linkedinUrl": "https://www.linkedin.com/in/v-ngyn"
+			},
+			{
+				"id": "ACoAAABkmIwBaBU5E5b6-wbqjUYni1i61RZdTT8",
+				"firstName": "Dave",
+				"lastName": "Surma",
+				"position": "Associate Professor and Chair at Indiana University South Bend",
+				"publicIdentifier": "dave-surma-23825b2",
+				"linkedinUrl": "https://www.linkedin.com/in/dave-surma-23825b2"
+			},
+			{
+				"id": "ACoAAFryIFQBmB49ojyEAu9ty3ItxRdE8PbjdOw",
+				"firstName": "Jacob",
+				"lastName": "Landry",
+				"position": "Software Engineer | BSc in Computer Science @ IUSB | Sales Advisor @ Best Buy",
+				"publicIdentifier": "jacob-landry-244bb0366",
+				"linkedinUrl": "https://www.linkedin.com/in/jacob-landry-244bb0366"
+			},
+			{
+				"id": "ACoAAFa8qfIBr_PQ2FptxUKJVIF2R-GTV7FZBo8",
+				"firstName": "Terence",
+				"lastName": "Nyamazana",
+				"position": "--",
+				"publicIdentifier": "terence-nyamazana-52a418347",
+				"linkedinUrl": "https://www.linkedin.com/in/terence-nyamazana-52a418347"
+			},
+			{
+				"id": "ACoAAEb1zoYBjmJQgaHCepuydWmbkvThHVH-kUY",
+				"firstName": "Vision",
+				"lastName": "Ability Zimbabwe",
+				"position": "Disability Inclusive Development ",
+				"publicIdentifier": "vision-ability-zimbabwe-05a84b292",
+				"linkedinUrl": "https://www.linkedin.com/in/vision-ability-zimbabwe-05a84b292"
+			},
+			{
+				"id": "ACoAAECqZRQBY8JuG6S2OOSpuIDP6LrlZt5N3eA",
+				"firstName": "Precious",
+				"lastName": "Nyakudya",
+				"position": "Social Work Professional | Rehabilitation & Reintegration | Community Development | Project Management | Human Rights & Social Justice",
+				"publicIdentifier": "precious-nyakudya-904400263",
+				"linkedinUrl": "https://www.linkedin.com/in/precious-nyakudya-904400263"
+			},
+			{
+				"id": "ACoAADsSaikBAt7GafMggm90w34ifp3mQ3vNybU",
+				"firstName": "Selina",
+				"lastName": "Masunda",
+				"position": "Social Worker | Disability Inclusion | Community Development | AI Trainer& LLM Evaluation Specialist | Data Annotation ",
+				"publicIdentifier": "selina-masunda",
+				"linkedinUrl": "https://www.linkedin.com/in/selina-masunda"
+			},
+			{
+				"id": "ACoAAA7HjJ0Bpv45AtQxLF7osPJQK8dLzHb-ecY",
+				"firstName": "Michael",
+				"lastName": "Rushwaya",
+				"position": "Principal @ Nattie College | Educational Governance, Public Speaking",
+				"publicIdentifier": "michael-rushwaya-73905a6b",
+				"linkedinUrl": "https://www.linkedin.com/in/michael-rushwaya-73905a6b"
+			},
+			{
+				"id": "ACoAAFTsOIEBbCX54AAstYnULJC4uG8r_VvFRZg",
+				"firstName": "Panashe",
+				"lastName": "Mudzingwa",
+				"position": "Attended University of Zimbabwe",
+				"publicIdentifier": "panashe-mudzingwa-00119a339",
+				"linkedinUrl": "https://www.linkedin.com/in/panashe-mudzingwa-00119a339"
+			},
+			{
+				"id": "ACoAAEqdlOkB7wx1whh361VolvItQtioUyFZNS0",
+				"firstName": "Tinei",
+				"lastName": "Gwatiringa",
+				"position": "Social Care Worker",
+				"publicIdentifier": "tinei-gwatiringa-2092a52ab",
+				"linkedinUrl": "https://www.linkedin.com/in/tinei-gwatiringa-2092a52ab"
+			},
+			{
+				"id": "ACoAAFFQ-RUBENJhW2iGI9vgIVaRyXYdcSjE-UA",
+				"firstName": "Lorraine",
+				"lastName": "Maposa",
+				"position": "Elementary School Teacher ",
+				"publicIdentifier": "lorraine-maposa-b85a7a320",
+				"linkedinUrl": "https://www.linkedin.com/in/lorraine-maposa-b85a7a320"
+			},
+			{
+				"id": "ACoAAGRiCNABC34iFRDvfxPBMWRsc6cS9X51Qt4",
+				"firstName": "Racheal",
+				"lastName": "Bokosha",
+				"position": "Director at Montessori Villages Zimbabwe , \nAdvocate for the Montessori Pedagogy and \nEarly Childhood  Education Activist",
+				"publicIdentifier": "racheal-bokosha-9000253b0",
+				"linkedinUrl": "https://www.linkedin.com/in/racheal-bokosha-9000253b0"
+			},
+			{
+				"id": "ACoAAGn_V8QBUvk7y07gwP2CpeBdBn4qpZmhHvo",
+				"firstName": "Sharon",
+				"lastName": "Sadura",
+				"position": "Social Worker volunteer ChildlineZimbabwe WUA",
+				"publicIdentifier": "sharon-sadura-004691417",
+				"linkedinUrl": "https://www.linkedin.com/in/sharon-sadura-004691417"
+			}
+		],
+		"sectionTotals": {
+			"experience": 9,
+			"education": 2,
+			"certifications": 27,
+			"receivedRecommendations": 1,
+			"givenRecommendations": 1,
+			"skills": 69,
+			"courses": 0,
+			"languages": 0,
+			"projects": 0,
+			"volunteering": 0,
+			"publications": 0,
+			"patents": 0,
+			"organizations": 0,
+			"honorsAndAwards": 0,
+			"causes": 3
+		},
+		"connectedApps": [],
+		"givenRecommendations": [
+			{
+				"givenTo": "Ethan Arun",
+				"givenAt": "September 28, 2026",
+				"givenToLink": "https://www.linkedin.com/in/ethan-arun",
+				"givenToHeadline": "BCS AI Student @ Kettering University",
+				"givenToPicture": {
+					"url": "https://media.licdn.com/dms/image/v2/D5603AQHp0CthbzqFbQ/profile-displayphoto-crop_800_800/B56Zv2ZT0GKkAI-/0/1769365388910?e=1798070400&v=beta&t=q8UL94UCJng9xEH-yKvPhQqw0ypBSn6RoEmWkuwYCvE",
+					"sizes": [
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D5603AQHp0CthbzqFbQ/profile-displayphoto-crop_800_800/B56Zv2ZT0GKkAI-/0/1769365388910?e=1798070400&v=beta&t=q8UL94UCJng9xEH-yKvPhQqw0ypBSn6RoEmWkuwYCvE",
+							"width": 800,
+							"height": 800
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D5603AQHp0CthbzqFbQ/profile-displayphoto-scale_400_400/B56Zv2ZT0GKkAg-/0/1769365388994?e=1798070400&v=beta&t=Fgk8MWpVAmNVXJK2mn9mTPeB1gl7qB6jGJTyAuU_oTs",
+							"width": 400,
+							"height": 400
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D5603AQHp0CthbzqFbQ/profile-displayphoto-scale_200_200/B56Zv2ZT0GKkAY-/0/1769365388994?e=1798070400&v=beta&t=CHIOCjifBkSAwIZUu8e5yMEdtP3NI_JdVLfR6pIXu7c",
+							"width": 200,
+							"height": 200
+						},
+						{
+							"url": "https://media.licdn.com/dms/image/v2/D5603AQHp0CthbzqFbQ/profile-displayphoto-scale_100_100/B56Zv2ZT0GKkAc-/0/1769365388994?e=1798070400&v=beta&t=spTtlgk8iupgJtUa9grxEL0PthNn4SE8cOLfvGFjhgM",
+							"width": 100,
+							"height": 100
+						}
+					]
+				},
+				"description": "I had the privilege of mentoring Ethan during his summer internship at P.J. Wallbank Springs, where he demonstrated a strong sense of ownership from the very beginning.\n\nOver the course of his term, Ethan was assigned multiple projects, including building a full-stack feature for our internal Manufacturing Execution System (MES) end to end, from database design to workflow to user interface. He delivered with confidence and collaborated closely with our Quality and Maintenance teams throughout.\n\nHe was particularly effective in how he approached feedback. He engaged directly with the end users of his applications and incorporated their input to improve the user experience, rather than relying on his own assumptions. He was equally receptive to technical guidance, adapting his approach thoughtfully and staying focused on getting the solution right.\n\nEthan also showed genuine initiative. Upon completing his assigned projects, he proactively asked what else he could contribute, and he took on additional work for the team.\n\nHe brings drive, a willingness to learn, and a dependable work ethic to everything he does. I would welcome the opportunity to work with him again and highly recommend him to any team looking for a strong developer."
+			}
+		],
+		"interests": [
+			{
+				"interestName": "Top Voices",
+				"elements": [
+					{
+						"title": "Kevin O'Leary",
+						"subtitle": "Chairman, O’Leary Ventures and Beanstox",
+						"link": "https://www.linkedin.com/in/kevinolearytv",
+						"caption": "4,634,673 followers",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/C4E03AQFztoBPChLfwQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516323178819?e=1798070400&v=beta&t=ZlHp57JuKgPSpjIPuaEQlUPn9PQnhGDABWT4nzwsWMQ"
+						}
+					},
+					{
+						"title": "Hunter Walk",
+						"subtitle": "Funding Startups via Homebrew and new VCs via Screendoor LP",
+						"link": "https://www.linkedin.com/in/hunterwalk",
+						"caption": "882,550 followers",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/D5603AQGA2inUETdvnA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1673672352797?e=1798070400&v=beta&t=_MqG-Q387wNlj-JnSONA6HH4idVYMLhJk2qlwwhcePM"
+						}
+					}
+				]
+			},
+			{
+				"interestName": "Companies",
+				"elements": [
+					{
+						"title": "Microsoft",
+						"subtitle": null,
+						"link": "https://www.linkedin.com/company/1035/",
+						"caption": "29,640,682 followers",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQH32RJQCl3dDQ/company-logo_400_400/B56ZYQ0mrGGoAc-/0/1744038948046/microsoft_logo?e=1798070400&v=beta&t=Ny5_DcwlC6t1SUb-KsVzbNb1OPPNPIYbRsdYnsK0SsQ"
+						}
+					},
+					{
+						"title": "Intel",
+						"subtitle": null,
+						"link": "https://www.linkedin.com/company/1053/",
+						"caption": "4,460,688 followers",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/C560BAQGpvWtEtj9oTQ/company-logo_400_400/company-logo_400_400/0/1630663244736/intel_corporation_logo?e=1798070400&v=beta&t=uqqhpPiPuM6zVtAysvyXNB_zuR9bvq2mxz3NttjD9v4"
+						}
+					}
+				]
+			},
+			{
+				"interestName": "Groups",
+				"elements": [
+					{
+						"title": "Python Developers Community (moderated)",
+						"subtitle": null,
+						"link": "https://www.linkedin.com/groups/25827",
+						"caption": "2,817,404 members",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/D4E07AQGgKbsF_8T1UQ/group-logo_image-shrink_400x400/B4EZ9HZ.dGJIAQ-/0/1783609420070?e=1796788800&v=beta&t=u-L_gj6qCnQQIoODiPhsiq-DGd-PNTomCN1LxOYmLg4"
+						}
+					},
+					{
+						"title": ".NET Developers",
+						"subtitle": null,
+						"link": "https://www.linkedin.com/groups/40949",
+						"caption": "636,958 members",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/C4E07AQHIbj0ELKRZag/group-logo_image-shrink_400x400/group-logo_image-shrink_400x400/0/1633370639965?e=1796788800&v=beta&t=ZiZYcA5SeL5FJgUN39Ve87_YN9xOb4o5uuYtgV09HAA"
+						}
+					}
+				]
+			},
+			{
+				"interestName": "Newsletters",
+				"elements": [
+					{
+						"title": "TED Originals",
+						"subtitle": "Explore new ideas through original video series — from TED",
+						"link": "https://www.linkedin.com/newsletters/7374467737643028482",
+						"caption": "Published weekly",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/D4E12AQEzA2wNKM6yDQ/series-logo_image-shrink_300_300/B4EZldfUUnGoAQ-/0/1758210115194?e=1798070400&v=beta&t=0SWcWo59KlyeMYSmRRjt3O37W8brImLpbfyUVW2lBTI"
+						}
+					},
+					{
+						"title": "TechCrunch Daily",
+						"subtitle": "Get the best of TechCrunch's coverage, every weekday afternoon.",
+						"link": "https://www.linkedin.com/newsletters/7364019341467471872",
+						"caption": "Published daily",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/D4E12AQHMGlY2W6PnsQ/series-logo_image-shrink_300_300/B4EZjJAd6QGcAc-/0/1755719000083?e=1798070400&v=beta&t=k7e5SCewrGanCIDu0XDied3B1R2EWJBOc6XQPcbcqNo"
+						}
+					}
+				]
+			},
+			{
+				"interestName": "Schools",
+				"elements": [
+					{
+						"title": "University of Notre Dame",
+						"subtitle": null,
+						"link": "https://www.linkedin.com/school/166658/",
+						"caption": "255,453 followers",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/D560BAQFTtW9IxZTgdA/company-logo_400_400/company-logo_400_400/0/1737395581692?e=1798070400&v=beta&t=PQAITqo_gaKTBQCe-FzirA6SIKJ9R0ywxoEAZptxzeU"
+						}
+					},
+					{
+						"title": "AMA University",
+						"subtitle": null,
+						"link": "https://www.linkedin.com/school/15095669/",
+						"caption": "80,599 followers",
+						"image": {
+							"url": "https://media.licdn.com/dms/image/v2/C4E0BAQHnvI_zx0ClHw/company-logo_400_400/company-logo_400_400/0/1630566879995/ama_university_logo?e=1798070400&v=beta&t=iVNLb1yV4pFj05nYNPVtoQN4-4cBwHYAWBbI_T6A4JU"
+						}
+					}
+				]
+			}
+		],
+		"originalQuery": {
+			"query": "https://www.linkedin.com/in/aebbie-rontos-9a656972/"
+		}
+	}
+]
