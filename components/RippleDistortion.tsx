@@ -8,6 +8,7 @@ const MAX_WAVES = 100;
 const QUALITY_SCALE: Record<string, number> = { low: 0.4, medium: 0.7, high: 1 };
 const START_SCALE = 1.5;
 const LIFE_CONSTANT = Math.log(500);
+const CROSSFADE_SECONDS = 1.2;
 
 const waveVertex = `
 precision highp float;
@@ -69,9 +70,12 @@ precision highp float;
 varying vec2 vUv;
 
 uniform sampler2D uTexture;
+uniform sampler2D uTexture2;
 uniform sampler2D uDisplacement;
 uniform vec2 uResolution;
 uniform vec2 uTextureSize;
+uniform vec2 uTextureSize2;
+uniform float uMix;
 uniform vec2 uTexel;
 uniform vec3 uTint;
 uniform vec3 uHighlight;
@@ -84,30 +88,37 @@ uniform float uGrayscale;
 
 const float TAU = 6.283185307179586;
 
-vec2 coverUV(vec2 uv) {
-  vec2 safe = max(uTextureSize, vec2(1.0));
+vec2 coverUV(vec2 uv, vec2 size) {
+  vec2 safe = max(size, vec2(1.0));
   vec2 s = uResolution / safe;
   vec2 scaledSize = safe * max(s.x, s.y);
   vec2 offset = (uResolution - scaledSize) * 0.5;
   return (uv * uResolution - offset) / scaledSize;
 }
 
+vec3 sampleImage(sampler2D tex, vec2 size, vec2 push) {
+  vec2 base = coverUV(vUv, size);
+  if (uDispersion > 0.001) {
+    float split = uDispersion * 0.25;
+    return vec3(
+      texture2D(tex, base + push * (1.0 + split)).r,
+      texture2D(tex, base + push).g,
+      texture2D(tex, base + push * (1.0 - split)).b
+    );
+  }
+  return texture2D(tex, base + push).rgb;
+}
+
 void main() {
   float amount = texture2D(uDisplacement, vUv).r;
-  vec2 base = coverUV(vUv);
 
   float theta = amount * uSwirl * TAU;
   vec2 dir = vec2(sin(theta), cos(theta));
   vec2 push = dir * amount * uStrength;
 
-  vec3 color;
-  if (uDispersion > 0.001) {
-    float split = uDispersion * 0.25;
-    color.r = texture2D(uTexture, base + push * (1.0 + split)).r;
-    color.g = texture2D(uTexture, base + push).g;
-    color.b = texture2D(uTexture, base + push * (1.0 - split)).b;
-  } else {
-    color = texture2D(uTexture, base + push).rgb;
+  vec3 color = sampleImage(uTexture, uTextureSize, push);
+  if (uMix > 0.001) {
+    color = mix(color, sampleImage(uTexture2, uTextureSize2, push), uMix);
   }
 
   if (uGrayscale > 0.001) {
@@ -179,9 +190,12 @@ interface Wave {
 
 interface CompositeUniforms {
   uTexture: { value: Texture };
+  uTexture2: { value: Texture };
   uDisplacement: { value: Texture };
   uResolution: { value: [number, number] };
   uTextureSize: { value: [number, number] };
+  uTextureSize2: { value: [number, number] };
+  uMix: { value: number };
   uTexel: { value: [number, number] };
   uTint: { value: [number, number, number] };
   uHighlight: { value: [number, number, number] };
@@ -243,6 +257,7 @@ const RippleDistortion = ({
   const mountRef = useRef<HTMLDivElement | null>(null);
   const configRef = useRef<WaveConfig>({} as WaveConfig);
   const uniformsRef = useRef<RippleUniforms | null>(null);
+  const loadRef = useRef<((url: string) => void) | null>(null);
 
   useEffect(() => {
     configRef.current = { brushSize, spread, fade, spacing, clickStrength, trigger, enabled };
@@ -270,24 +285,16 @@ const RippleDistortion = ({
     canvas.style.display = 'block';
     mount.appendChild(canvas);
 
-    const imageTexture = new Texture(gl, {
-      generateMipmaps: false,
-      minFilter: gl.LINEAR,
-      magFilter: gl.LINEAR,
-      wrapS: gl.CLAMP_TO_EDGE,
-      wrapT: gl.CLAMP_TO_EDGE
-    });
+    const makeTexture = () =>
+      new Texture(gl, {
+        generateMipmaps: false,
+        minFilter: gl.LINEAR,
+        magFilter: gl.LINEAR,
+        wrapS: gl.CLAMP_TO_EDGE,
+        wrapT: gl.CLAMP_TO_EDGE
+      });
 
     let disposed = false;
-    const image = new window.Image();
-    image.crossOrigin = 'anonymous';
-    image.decoding = 'async';
-    image.onload = () => {
-      if (disposed) return;
-      imageTexture.image = image;
-      compositeUniforms.uTextureSize.value = [image.naturalWidth || 1, image.naturalHeight || 1];
-    };
-    image.src = src;
 
     const offsets = new Float32Array(MAX_WAVES * 2);
     const scales = new Float32Array(MAX_WAVES * 2);
@@ -335,10 +342,13 @@ const RippleDistortion = ({
     });
 
     const compositeUniforms: CompositeUniforms = {
-      uTexture: { value: imageTexture },
+      uTexture: { value: makeTexture() },
+      uTexture2: { value: makeTexture() },
       uDisplacement: { value: displacementTarget.texture },
       uResolution: { value: [1, 1] },
       uTextureSize: { value: [1, 1] },
+      uTextureSize2: { value: [1, 1] },
+      uMix: { value: 0 },
       uTexel: { value: [1, 1] },
       uTint: { value: hexToRGB(tint) },
       uHighlight: { value: hexToRGB(highlightColor) },
@@ -362,6 +372,43 @@ const RippleDistortion = ({
     });
 
     uniformsRef.current = { wave: waveUniforms, composite: compositeUniforms };
+
+    // Image swaps crossfade: the new image goes into uTexture2, uMix ramps 0→1, then the slots swap.
+    let hasImage = false;
+    let fadeProgress = -1; // <0 = idle
+    let requestedSrc = '';
+    const commitFade = () => {
+      const u = compositeUniforms;
+      [u.uTexture.value, u.uTexture2.value] = [u.uTexture2.value, u.uTexture.value];
+      [u.uTextureSize.value, u.uTextureSize2.value] = [u.uTextureSize2.value, u.uTextureSize.value];
+      u.uMix.value = 0;
+      fadeProgress = -1;
+    };
+    const load = (url: string) => {
+      if (url === requestedSrc) return;
+      requestedSrc = url;
+      const image = new window.Image();
+      image.crossOrigin = 'anonymous';
+      image.decoding = 'async';
+      image.onload = () => {
+        if (disposed || url !== requestedSrc) return;
+        const size: [number, number] = [image.naturalWidth || 1, image.naturalHeight || 1];
+        if (!hasImage) {
+          hasImage = true;
+          compositeUniforms.uTexture.value.image = image;
+          compositeUniforms.uTextureSize.value = size;
+          return;
+        }
+        if (fadeProgress >= 0) commitFade();
+        compositeUniforms.uTexture2.value.image = image;
+        compositeUniforms.uTextureSize2.value = size;
+        if (reduceMotion) commitFade();
+        else fadeProgress = 0;
+      };
+      image.src = url;
+    };
+    loadRef.current = load;
+    load(src);
 
     let width = 1;
     let height = 1;
@@ -447,6 +494,12 @@ const RippleDistortion = ({
       previousTime = now;
       const cfg = configRef.current;
 
+      if (fadeProgress >= 0) {
+        fadeProgress = Math.min(1, fadeProgress + delta / CROSSFADE_SECONDS);
+        compositeUniforms.uMix.value = fadeProgress * fadeProgress * (3 - 2 * fadeProgress);
+        if (fadeProgress >= 1) commitFade();
+      }
+
       const growth = reduceMotion ? 0 : 1 - Math.exp(-delta * 1.09);
       const decay = reduceMotion ? 1 : Math.exp((-delta * LIFE_CONSTANT) / Math.max(0.15, cfg.fade));
 
@@ -490,12 +543,17 @@ const RippleDistortion = ({
       window.removeEventListener('pointermove', onMove);
       window.removeEventListener('pointerdown', onDown);
       uniformsRef.current = null;
+      loadRef.current = null;
       if (canvas.parentNode === mount) mount.removeChild(canvas);
       const ext = gl.getExtension('WEBGL_lose_context');
       if (ext) ext.loseContext();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [src, quality]);
+  }, [quality]);
+
+  useEffect(() => {
+    loadRef.current?.(src);
+  }, [src]);
 
   useEffect(() => {
     const u = uniformsRef.current;
