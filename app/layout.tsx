@@ -3,6 +3,7 @@ import { Geist_Mono, Outfit, Oxanium } from "next/font/google";
 import "./globals.css";
 import heroBg from "@/assets/images/hero-bg.jpg";
 import { cn } from "@/lib/utils";
+import { Analytics } from "@vercel/analytics/next"
 
 const oxaniumHeading = Oxanium({ subsets: ["latin"], variable: "--font-heading" });
 
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={cn("dark h-full scroll-smooth antialiased bg-black", geistMono.variable, "font-sans", outfit.variable, oxaniumHeading.variable)}
     >
       <body className="min-h-full flex flex-col bg-transparent">{children}</body>
+      <Analytics/>
     </html>
   );
 }
